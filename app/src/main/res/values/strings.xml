@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirScroll</string>
+    <string name="tile_label">AirScroll</string>
+    <string name="tile_on">Aktif</string>
+    <string name="tile_off">Mati</string>
+
+    <string name="a11y_desc">AirScroll memakai layanan ini untuk menggulir layar saat Anda melambaikan tangan ke atas atau ke bawah di depan kamera depan. Semua proses terjadi di perangkat; tidak ada data yang dikirim ke mana pun.</string>
+
+    <string name="subtitle">Gulir layar tanpa menyentuh: lambaikan tangan ke atas atau ke bawah di depan kamera depan. Semua diproses di ponsel, tanpa internet.</string>
+    <string name="main_title">Gulir Gestur</string>
+    <string name="main_on">Aktif. Lambaikan tangan ke atas/bawah di depan kamera depan.</string>
+    <string name="main_off">Mati</string>
+    <string name="need_perms">Lengkapi izin Kamera dan Aksesibilitas dulu.</string>
+
+    <string name="section_perms">Izin yang diperlukan</string>
+    <string name="section_settings">Pengaturan</string>
+
+    <string name="perm_camera">Kamera</string>
+    <string name="perm_camera_desc">Membaca gerakan tangan. Gambar tidak ditampilkan, disimpan, atau dikirim.</string>
+    <string name="perm_notif">Notifikasi</string>
+    <string name="perm_notif_desc">Penanda bahwa kamera sedang dipakai AirScroll.</string>
+    <string name="perm_acc">Aksesibilitas</string>
+    <string name="perm_acc_desc">Menjalankan gulir layar dan menampilkan indikator bulat di tengah atas.</string>
+    <string name="perm_battery">Tanpa pembatasan baterai</string>
+    <string name="perm_battery_desc">Agar AirScroll tidak dimatikan sistem saat di latar belakang.</string>
+
+    <string name="status_ok">✔ Diizinkan</string>
+    <string name="status_no">Belum diizinkan</string>
+    <string name="btn_allow">Izinkan</string>
+
+    <string name="sens_label">Sensitivitas: %1$d%%</string>
+    <string name="invert_label">Balik arah gulir</string>
+    <string name="skin_label">Mode akurat (filter warna kulit)</string>
+
+    <string name="tips">Quick Settings: geser panel notifikasi ke bawah, ketuk ikon edit (pensil), lalu tarik ubin AirScroll ke panel. Ketuk ubin itu untuk menyalakan atau mematikan.\n\nVivo / Funtouch OS: buka Pengaturan, Baterai, Konsumsi daya latar belakang tinggi, lalu izinkan AirScroll. Di iManager, izinkan juga Mulai otomatis. Nama menu bisa sedikit berbeda.\n\nCara pakai: arahkan telapak tangan ke kamera depan sekitar 20 sampai 40 cm, lalu gerakkan ke atas atau ke bawah dengan tegas. Tarik tangan kembali pelan-pelan agar tidak terbaca sebagai gerakan kedua.</string>
+
+    <string name="dlg_acc_title">Aktifkan Aksesibilitas</string>
+    <string name="dlg_acc_msg">Buka Pengaturan, Aksesibilitas, cari AirScroll (kadang di Layanan terunduh atau Aplikasi terinstal), lalu nyalakan. Layanan ini hanya dipakai untuk menggulir layar dan tidak membaca isi layar Anda.</string>
+    <string name="open_settings">Buka pengaturan</string>
+    <string name="later">Nanti</string>
+
+    <string name="notif_channel">AirScroll aktif</string>
+    <string name="notif_title">AirScroll aktif</string>
+    <string name="notif_text">Kamera depan membaca gerakan tangan. Semua diproses di perangkat.</string>
+    <string name="notif_stop">Matikan</string>
+    <string name="camera_failed">Kamera tidak bisa dibuka. Mungkin sedang dipakai aplikasi lain.</string>
+
+    <string name="gesture_down">Gulir ke bawah</string>
+    <string name="gesture_up">Gulir ke atas</string>
+</resources>
+      
